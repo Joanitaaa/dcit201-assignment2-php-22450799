@@ -33,3 +33,7 @@ Run each command above and paste its complete terminal output here before submis
 
 ## AI disclosure
 ChatGPT was used to assist with drafting and checking code and README explanations. The student must review, test, understand and be able to explain every line, and should amend this disclosure if the actual use differs.
+## Project Structure
+
+This project is divided into four question folders.
+Each folder contains the PHP files required for its respective question.
